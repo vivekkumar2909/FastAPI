@@ -1,0 +1,102 @@
+{
+  "P001": {
+    "name": "Ananya Sharma",
+    "city": "Guwahati",
+    "age": 28,
+    "gender": "female",
+    "height": 1.65,
+    "weight": 90,
+    "bmi": 33.06,
+    "verdict": "Obese"
+  },
+  "P002": {
+    "name": "Ravi Mehta",
+    "city": "Mumbai",
+    "age": 35,
+    "gender": "male",
+    "height": 1.75,
+    "weight": 85,
+    "bmi": 27.76,
+    "verdict": "Overweight"
+  },
+  "P003": {
+    "name": "Sneha Kulkarni",
+    "city": "Pune",
+    "age": 22,
+    "gender": "female",
+    "height": 1.6,
+    "weight": 45,
+    "bmi": 17.58,
+    "verdict": "Underweight"
+  },
+  "P004": {
+    "name": "Amit Verma",
+    "city": "Delhi",
+    "age": 40,
+    "gender": "male",
+    "height": 1.72,
+    "weight": 78,
+    "bmi": 26.38,
+    "verdict": "Overweight"
+  },
+  "P005": {
+    "name": "Neha Singh",
+    "city": "Patna",
+    "age": 30,
+    "gender": "female",
+    "height": 1.58,
+    "weight": 55,
+    "bmi": 22.03,
+    "verdict": "Normal"
+  },
+  "P006": {
+    "name": "Karan Malhotra",
+    "city": "Chandigarh",
+    "age": 27,
+    "gender": "male",
+    "height": 1.8,
+    "weight": 72,
+    "bmi": 22.22,
+    "verdict": "Normal"
+  },
+  "P007": {
+    "name": "Pooja Nair",
+    "city": "Kochi",
+    "age": 34,
+    "gender": "female",
+    "height": 1.62,
+    "weight": 68,
+    "bmi": 25.91,
+    "verdict": "Overweight"
+  },
+  "P008": {
+    "name": "Rahul Das",
+    "city": "Kolkata",
+    "age": 45,
+    "gender": "male",
+    "height": 1.7,
+    "weight": 92,
+    "bmi": 31.83,
+    "verdict": "Obese"
+  },
+  "P009": {
+    "name": "Simran Kaur",
+    "city": "Amritsar",
+    "age": 26,
+    "gender": "female",
+    "height": 1.68,
+    "weight": 60,
+    "bmi": 21.26,
+    "verdict": "Normal"
+  },
+  "P010": {
+    "name": "Arjun Rao",
+    "city": "Bengaluru",
+    "age": 38,
+    "gender": "male",
+    "height": 1.74,
+    "weight": 105,
+    "bmi": 34.67,
+    "verdict": "Obese"
+  }
+}
